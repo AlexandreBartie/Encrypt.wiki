@@ -7,9 +7,9 @@ dotnet add package Encrypt.String
 ```csharp
 using Encrypt.String;
 
-public class xClass
+public class myClass
 {
-    public void xMethod(string text)
+    public void myMethod(string text)
     {
         var crypt = text.ToEncrypt();
         
