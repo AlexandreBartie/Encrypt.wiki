@@ -1,5 +1,7 @@
-## How to Use
-
+## Add Package
+```
+dotnet add package Encrypt.String
+```
 
 ## Code using Encrypt.String
 ```csharp
