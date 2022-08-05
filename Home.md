@@ -1,9 +1,18 @@
-using Encrypt;
+## How to Use
 
-public class Class
+
+## Code using Encrypt.String
+```csharp
+using Encrypt.String;
+
+public class xClass
 {
-    public void Method(string text)
+    public void xMethod(string text)
     {
-        var gravatar = text.ToGravatar();
+        var crypt = text.ToEncrypt();
+        
+        \\ your code here
+
     }
 }
+```
