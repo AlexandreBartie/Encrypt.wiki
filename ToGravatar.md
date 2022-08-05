@@ -1,4 +1,3 @@
-```
 ## Using default size (80)
 ```csharp
 using Encrypt.String;
