@@ -1,3 +1,5 @@
+This function returns the avatar image saved in Gravatar site, including the optional size to bring different avatar sizes. Default is 80.
+
 ## Using default size (80)
 ```csharp
 using Encrypt.String;
